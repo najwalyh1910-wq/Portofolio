@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio pribadi Najwa - mahasiswa dan web development.">
+  <title>Najwa | Personal Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#home">Najwa<span>.</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Buka menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header id="home" class="hero">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-7">
+        <p class="eyebrow">PERSONAL PORTFOLIO</p>
+        <h1>Halo, saya <span>Najwa.</span></h1>
+        <h2>Mahasiswa yang sedang belajar Web Development.</h2>
+        <p class="lead">Saya sedang mengembangkan kemampuan dalam HTML, CSS, JavaScript, jQuery, dan framework web melalui berbagai tugas serta project pemrograman web.</p>
+        <div class="d-flex flex-wrap gap-3 mt-4">
+          <a class="btn btn-primary btn-lg" href="#projects">Lihat Project <i class="bi bi-arrow-down-right"></i></a>
+          <a class="btn btn-outline-light btn-lg" href="#contact">Hubungi Saya</a>
+        </div>
+      </div>
+      <div class="col-lg-5 text-center">
+        <div class="profile-frame" aria-label="Foto profil Najwa">
+          <img src="assets/pp.jpeg" alt="Foto Profil Najwa" class="profile-image" onerror="this.onerror=null; this.src='assets/profile-placeholder.svg';">
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="about" class="section">
+  <div class="container">
+    <div class="section-heading"><p>ABOUT ME</p><h2>Tentang Saya</h2></div>
+    <div class="row g-4 align-items-stretch">
+      <div class="col-lg-7">
+        <div class="content-card h-100">
+          <h3>Belajar dari setiap project.</h3>
+          <p>Portfolio ini disusun berdasarkan project pemrograman web yang ada di repository tugas saya. Project-project tersebut menunjukkan proses belajar dari HTML dan CSS sampai JavaScript, event, perulangan, object, dan jQuery.</p>
+          <p>Salah satu project yang saya kerjakan adalah <strong>E-Commerce Shopshop</strong>, sebuah website toko online sederhana dengan bagian beranda, produk, tentang, kontak, dan footer.</p>
+          <div class="facts">
+            <div><strong>Fokus</strong><span>Web Development</span></div>
+            <div><strong>Project</strong><span>6 karya pilihan</span></div>
+            <div><strong>Framework</strong><span>Bootstrap</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <div class="quote-card h-100">
+          <i class="bi bi-code-slash"></i>
+          <h4>My learning journey</h4>
+          <p>“Belajar pemrograman bukan hanya tentang membuat program berjalan, tetapi juga memahami bagaimana setiap bagian bekerja.”</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="section soft-section">
+  <div class="container">
+    <div class="section-heading"><p>SKILLS</p><h2>Kemampuan yang Dipelajari</h2></div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3"><div class="skill-card"><i class="bi bi-filetype-html"></i><h4>HTML</h4><p>Menyusun struktur halaman dan elemen website.</p></div></div>
+      <div class="col-md-6 col-lg-3"><div class="skill-card"><i class="bi bi-filetype-css"></i><h4>CSS</h4><p>Mengatur layout, warna, typography, dan tampilan responsif.</p></div></div>
+      <div class="col-md-6 col-lg-3"><div class="skill-card"><i class="bi bi-filetype-js"></i><h4>JavaScript</h4><p>Memahami variabel, percabangan, function, object, loop, dan event.</p></div></div>
+      <div class="col-md-6 col-lg-3"><div class="skill-card"><i class="bi bi-bootstrap"></i><h4>Bootstrap</h4><p>Framework untuk membuat layout website yang responsif.</p></div></div>
+      <div class="col-md-6 col-lg-3"><div class="skill-card"><i class="bi bi-lightning-charge"></i><h4>DOM & Event</h4><p>Membuat interaksi halaman menggunakan JavaScript.</p></div></div>
+      <div class="col-md-6 col-lg-3"><div class="skill-card"><i class="bi bi-journal-code"></i><h4>jQuery</h4><p>Latihan manipulasi elemen dan event menggunakan jQuery.</p></div></div>
+      <div class="col-md-6 col-lg-3"><div class="skill-card"><i class="bi bi-git"></i><h4>Git</h4><p>Mengelola source code dan repository project.</p></div></div>
+      <div class="col-md-6 col-lg-3"><div class="skill-card"><i class="bi bi-phone"></i><h4>Responsive</h4><p>Membuat tampilan yang nyaman digunakan di desktop dan mobile.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="section">
+  <div class="container">
+    <div class="section-heading"><p>MY PROJECTS</p><h2>Project yang Pernah Saya Kerjakan</h2></div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4"><article class="project-card"><div class="project-top"><span>P11</span><i class="bi bi-cart3"></i></div><div class="project-body"><h3>E-Commerce Shopshop</h3><p>Website toko online statis dengan beranda, daftar produk, tentang, kontak, dan footer. Produk yang ditampilkan antara lain MacBook, kemeja, sepatu, dan tas.</p><div class="tags"><span>HTML</span><span>CSS</span></div></div></article></div>
+      <div class="col-md-6 col-lg-4"><article class="project-card"><div class="project-top"><span>P13</span><i class="bi bi-code-square"></i></div><div class="project-body"><h3>Script Dasar JavaScript</h3><p>Latihan JavaScript yang mencakup variabel, tipe data, percabangan, array, perulangan, dan function untuk memproses input nilai mahasiswa.</p><div class="tags"><span>JavaScript</span><span>DOM</span></div></div></article></div>
+      <div class="col-md-6 col-lg-4"><article class="project-card"><div class="project-top"><span>P15</span><i class="bi bi-calculator"></i></div><div class="project-body"><h3>Simulasi Perhitungan Belanja</h3><p>Halaman latihan yang menerima nama pembeli dan total belanja, lalu menampilkan hasil perhitungan melalui JavaScript.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div></article></div>
+      <div class="col-md-6 col-lg-4"><article class="project-card"><div class="project-top"><span>P16</span><i class="bi bi-arrow-repeat"></i></div><div class="project-body"><h3>Perulangan JavaScript</h3><p>Latihan for, while, do while, for...of, for...in, break, dan continue, termasuk contoh array, nilai mahasiswa, belanja, dan tabungan.</p><div class="tags"><span>JavaScript</span><span>Loop</span></div></div></article></div>
+      <div class="col-md-6 col-lg-4"><article class="project-card"><div class="project-top"><span>P18</span><i class="bi bi-cursor-fill"></i></div><div class="project-body"><h3>Tombol Menghindar</h3><p>Praktik event JavaScript yang membuat tombol berpindah ke posisi acak ketika kursor mendekatinya.</p><div class="tags"><span>JavaScript</span><span>Event</span></div></div></article></div>
+      <div class="col-md-6 col-lg-4"><article class="project-card"><div class="project-top"><span>P19</span><i class="bi bi-magic"></i></div><div class="project-body"><h3>Belajar jQuery</h3><p>Latihan mengubah judul, menyembunyikan dan menampilkan elemen, mengubah warna kotak, serta menangani input dengan jQuery.</p><div class="tags"><span>jQuery</span><span>HTML</span></div></div></article></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section soft-section">
+  <div class="container">
+    <div class="section-heading"><p>CONTACT</p><h2>Hubungi Saya</h2></div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-lg-5"><div class="contact-card"><h3>Mari terhubung 👋</h3><p>Silakan isi form di samping untuk mencoba fitur JavaScript pada portfolio ini.</p><div class="contact-item"><i class="bi bi-envelope"></i><span>najwalyh1910@gmail.com</span></div><div class="contact-item"><i class="bi bi-github"></i><span>GitHub: najwalyh1910-wq</span></div><div class="contact-item"><i class="bi bi-instagram"></i><span>Instagram: @najwalyh19</span></div></div></div>
+      <div class="col-lg-7"><form id="contactForm" class="contact-form"><div class="row g-3"><div class="col-md-6"><label for="name">Nama</label><input id="name" class="form-control" type="text" required></div><div class="col-md-6"><label for="email">Email</label><input id="email" class="form-control" type="email" required></div><div class="col-12"><label for="message">Pesan</label><textarea id="message" class="form-control" rows="5" required></textarea></div><div class="col-12"><button class="btn btn-primary" type="submit">Kirim Pesan <i class="bi bi-send"></i></button></div></div></form></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container text-center"><div class="footer-brand">Najwa<span>.</span></div><p>Personal Portfolio — Pemrograman Web</p><div class="socials"><a href="https://github.com/najwalyh1910-wq?tab=repositories" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a><a href="https://www.instagram.com/najwalyh19" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a><a href="mailto:najwalyh1910@gmail.com" aria-label="Email"><i class="bi bi-envelope"></i></a></div><hr><small>&copy; <span id="year"></span> Najwa. Dibuat dengan HTML, CSS, JavaScript & Bootstrap.</small></div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
